@@ -1,0 +1,10 @@
+[package]
+name = "ktail"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rdkafka = { version = "0.40", features = ["cmake-build"] }
+clap = { version = "4.6.7", features = ["derive"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal"] }
+log = "0.4.35"
